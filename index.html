@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manivizhi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body class="dark">
+  <!-- 🌟 Hero -->
+  <section class="hero">
+    <img src="images/profile.jpg" class="profile-pic animated-pic" alt="Manivizhi Photo">
+    <br>
+    <h1 id="typing"></h1>
+    <p>Creating smart and interactive web experiences 🚀</p>
+  </section>
+  <!-- 👩‍💻 About Me -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <br>
+    <p class="two-line">
+      I'm <strong>Manivizhi</strong>, a passionate web developer who loves HTML, CSS, JS. <br>
+      I am also learning data analytics to explore insights from data.
+    </p>
+    <!-- Social Logos -->
+  <div class="social-logos">
+    <a href="https://www.linkedin.com/in/manivizhi-indhumani-3b2043259" target="_blank">
+      <img src="images/linkedin.png"  alt="LinkedIn Logo" class="social-logo">
+    </a>
+    <a href="https://github.com/manivizhi2005" target="_blank">
+      <img src="images/github.png" class="social-logo">
+    </a>
+    <a href="https://www.codechef.com/users/crash_iris_37" target="_blank">
+      <img src="images/codechef.png" class="social-logo">
+    </a>
+  </div>
+    <div class="resume-btn">
+      <a href="resume.pdf" target="_blank" download><i class="fas fa-file-download"></i> Download Resume</a>
+    </div>
+  </section>
+  <!-- 💼 Projects -->
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <br>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>Automated Scheduling & Smart Reminder System</h3>
+        <button class="view-btn" onclick="showDetails(1)">View Details</button>
+      </div>
+      <div class="project-card">
+        <h3>Internship Tracking System</h3>
+        <button class="view-btn" onclick="showDetails(2)">View Details</button>
+      </div>
+      <div class="project-card">
+        <h3>Photo Studio Website</h3>
+        <button class="view-btn" onclick="showDetails(3)">View Details</button>
+      </div>
+      <div class="project-card">
+        <h3>Food Delivery App</h3>
+        <button class="view-btn" onclick="showDetails(4)">View Details</button>
+      </div>
+    </div>
+  </section>
+  <!-- 🧠 Skills -->
+   <section class="skills">
+  <h2>My Skills</h2>
+  <br>
+  <div class="skills-circle">
+    <div class="skill">
+      <svg>
+        <circle cx="60" cy="60" r="45"></circle>
+        <circle cx="60" cy="60" r="45" data-percent="100" data-color="#ff4757"></circle>
+      </svg>
+      <p>HTML<br>100%</p>
+    </div>
+    <div class="skill">
+      <svg>
+        <circle cx="60" cy="60" r="45"></circle>
+        <circle cx="60" cy="60" r="45" data-percent="70" data-color="#1e90ff"></circle>
+      </svg>
+      <p>CSS<br>70%</p>
+    </div>
+    <div class="skill">
+      <svg>
+        <circle cx="60" cy="60" r="45"></circle>
+        <circle cx="60" cy="60" r="45" data-percent="70" data-color="#f0db4f"></circle>
+      </svg>
+      <p>JavaScript<br>70%</p>
+    </div>
+    <div class="skill">
+      <svg>
+        <circle cx="60" cy="60" r="45"></circle>
+        <circle cx="60" cy="60" r="45" data-percent="70" data-color="#4B8BBE"></circle>
+      </svg>
+      <p>Python<br>70%</p>
+    </div>
+    <div class="skill">
+      <svg>
+        <circle cx="60" cy="60" r="45"></circle>
+        <circle cx="60" cy="60" r="45" data-percent="50" data-color="#ff6347"></circle>
+      </svg>
+      <p>SQL<br>50%</p>
+    </div>
+  </div>
+</section>
+  <!-- 🛠 Tools -->
+  <section class="tools">
+    <h2>Tools I Use</h2>
+    <br>
+    <div class="tool-icons">
+      <div class="tool">
+        <img src="images/vscode.png" alt="VS Code"><p>VS Code</p>
+      </div>
+      <div class="tool">
+        <img src="images/excel.png" alt="Excel"><p>Excel</p>
+      </div>
+      <div class="tool">
+        <img src="images/powerbi.png" alt="Power BI"><p>Power BI</p>
+      </div>
+      <div class="tool">
+        <img src="images/figma.png" alt="Figma"><p>Figma</p>
+      </div>
+    </div>
+  </section>
+  <!-- 📩 Contact -->
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <br>
+    <form id="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  <!-- 🪄 Popup for Project Details -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+      <h3 id="popup-title"></h3>
+      <ul id="popup-points"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Manivizhi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
